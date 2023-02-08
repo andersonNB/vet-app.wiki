@@ -6,5 +6,6 @@
 
 ### 🎨STYLES:
 - 🖌️tool: SASS
+- 🤘🏻Bootstrap 5
 - ⚛ Atomic design
 - 🧑🏻‍🎨 BEM nomenclature
