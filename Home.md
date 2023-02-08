@@ -5,7 +5,7 @@
 
 
 ### 🎨STYLES:
-- 🖌️tool: SASS
-- 🤘🏻Bootstrap 5
+- 🖌️tool: SASS (as preprocessor css)
+- 🤘🏻Bootstrap 5 (framework css)
 - ⚛ Atomic design
 - 🧑🏻‍🎨 BEM nomenclature
