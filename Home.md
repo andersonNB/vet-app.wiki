@@ -4,6 +4,7 @@
 - clean architecture - agnostic
 
 
-### SASS/STYLES:
-- Atomic design
-- BEM nomenclature
+### 🎨STYLES:
+- 🖌️tool: SASS
+- ⚛ Atomic design
+- 🧑🏻‍🎨 BEM nomenclature
