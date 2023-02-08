@@ -1,8 +1,9 @@
 # Welcome to the vet-app wiki!
 
-Project structure:
+### Project structure:
 - clean architecture - agnostic
 
 
-### CSS/STYLES:
+### SASS/STYLES:
+- Atomic design
 - BEM nomenclature
