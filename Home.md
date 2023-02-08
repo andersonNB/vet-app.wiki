@@ -1,6 +1,6 @@
 # Welcome to the vet-app wiki!
 
-### Project structure:
+### 🏛️ Project structure:
 - clean architecture - agnostic
 
 
