@@ -2,7 +2,6 @@
 
 ### 🏛️ Project structure:
 - 🗂️clean architecture - agnostic
-- ⚛ Atomic design
 
 
 ### 🎨STYLES:
